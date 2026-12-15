@@ -1,0 +1,414 @@
+<?xml version="1.0" encoding="utf-8"?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <task>
+      <id>3314</id>
+      <name>Ciemna_WJ_2.mp4_frame_600</name>
+      <size>1</size>
+      <mode>annotation</mode>
+      <overlap>0</overlap>
+      <bugtracker/>
+      <created>2022-02-28 08:53:08.530917+00:00</created>
+      <updated>2022-06-20 11:29:29.112638+00:00</updated>
+      <start_frame>0</start_frame>
+      <stop_frame>0</stop_frame>
+      <frame_filter/>
+      <labels>
+        <label>
+          <name>content</name>
+          <color>#80f8bb</color>
+          <attributes>
+            <attribute>
+              <name>Difficult</name>
+              <mutable>False</mutable>
+              <input_type>checkbox</input_type>
+              <default_value>false</default_value>
+              <values>false</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>person</name>
+          <color>#c06060</color>
+          <attributes>
+            <attribute>
+              <name>hand_only</name>
+              <mutable>False</mutable>
+              <input_type>checkbox</input_type>
+              <default_value>false</default_value>
+              <values>false</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>visible_corner</name>
+          <color>#2a7dd1</color>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>invisible_corner</name>
+          <color>#3d3df5</color>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>content_red</name>
+          <color>#fa3253</color>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>content_white</name>
+          <color>#3df53d</color>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>content_blue</name>
+          <color>#3d3df5</color>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>content_green</name>
+          <color>#24b353</color>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>reflection</name>
+          <color>#f078f0</color>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>invisible_mid_corner</name>
+          <color>#89a408</color>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>visible_mid_corner</name>
+          <color>#64be70</color>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>invisible_picture_edge</name>
+          <color>#676770</color>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>visible_picture_edge</name>
+          <color>#9e96c3</color>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>board</name>
+          <color>#3d3df5</color>
+          <attributes>
+          </attributes>
+        </label>
+      </labels>
+      <segments>
+        <segment>
+          <id>3294</id>
+          <start>0</start>
+          <stop>0</stop>
+          <url>http://cvat.sharetheboard.com/?id=3294</url>
+        </segment>
+      </segments>
+      <owner>
+        <username>w_jakubowska</username>
+        <email>weronika.jakubowska@poczta.onet.pl</email>
+      </owner>
+      <assignee>
+        <username>w_jakubowska</username>
+        <email>weronika.jakubowska@poczta.onet.pl</email>
+      </assignee>
+    </task>
+    <dumped>2023-10-23 09:19:20.073261+00:00</dumped>
+    <frame_source type="video" path="video/Ciemna_WJ_2.mp4">
+      <video name="Ciemna_WJ_2.mp4" frame="600"/>
+    </frame_source>
+  </meta>
+  <image id="0" name="Ciemna_WJ_2.mp4_frame_600.png" width="640" height="360">
+    <polygon label="person" occluded="0" source="manual" points="36.62,325.09;36.02,319.50;35.11,311.50;36.17,302.75;37.08,295.65;37.08,287.50;36.32,284.78;37.53,283.73;36.47,281.76;36.47,279.05;37.83,276.03;37.23,268.03;26.81,263.65;24.55,260.03;24.09,253.08;25.15,245.23;26.51,235.12;29.23,223.04;31.79,211.87;34.96,203.12;41.00,197.38;50.06,190.74;55.19,186.06;59.87,180.78;59.42,178.06;58.06,176.10;57.60,174.44;57.30,172.78;57.00,171.27;56.55,169.76;56.40,168.25;56.09,166.74;55.79,165.08;55.49,163.42;55.19,161.91;54.89,160.40;54.89,158.89;54.89,157.38;54.74,155.72;54.59,154.21;54.59,152.70;54.89,151.04;55.49,149.68;56.55,148.33;57.60,147.12;58.66,145.91;59.87,144.85;61.08,143.95;62.59,143.19;63.94,142.59;65.30,141.99;66.81,141.68;68.32,141.53;69.98,141.53;71.49,141.53;73.00,141.68;74.81,141.68;76.47,141.68;77.98,141.68;80.10,142.44;81.45,143.04;82.96,143.49;84.32,144.55;85.68,145.61;86.89,146.51;88.25,147.42;89.45,148.78;90.36,149.99;91.12,151.49;91.57,153.00;91.87,154.51;92.02,156.17;92.17,157.68;92.17,159.19;92.17,160.85;92.17,162.36;91.57,164.02;91.27,165.53;91.57,167.04;92.02,168.55;92.32,170.21;92.47,171.72;92.47,173.68;92.47,175.50;92.32,177.01;91.87,178.51;91.12,180.02;90.36,181.53;89.45,182.89;88.55,184.10;87.49,185.31;86.13,186.36;85.08,187.42;85.68,188.93;87.19,189.38;89.00,189.84;90.66,190.89;91.87,191.95;92.78,193.16;93.68,194.52;94.59,196.03;95.34,197.84;96.10,199.65;96.55,201.46;97.00,202.97;97.76,205.23;98.81,206.89;99.42,208.70;100.02,210.52;100.47,212.78;100.93,215.04;101.38,216.86;101.83,218.67;102.29,220.48;102.89,222.74;103.34,224.86;103.49,226.82;103.49,228.93;103.79,231.05;104.10,233.16;105.30,233.46;105.61,236.03;104.85,238.14;107.12,240.56;108.47,241.61;109.98,242.82;111.19,244.03;112.40,245.23;113.46,246.59;114.97,246.74;116.47,246.89;117.98,246.29;121.61,248.86;121.91,250.37;122.21,252.18;122.21,253.99;122.51,255.65;122.21,257.31;121.76,258.82;121.31,260.48;120.40,261.69;119.19,262.90;117.83,263.65;116.47,264.41;114.97,264.86;113.30,264.86;111.49,264.86;109.68,264.86;107.72,264.86;106.21,265.16;104.55,266.07;103.04,266.97;101.98,266.82;102.13,270.29;102.13,272.10;102.13,273.76;102.13,275.58;102.13,277.54;101.98,278.90;101.83,281.01;101.68,282.52;101.38,284.33;101.23,286.14;100.78,288.10;100.78,289.61;101.38,291.43;101.68,293.24;100.93,294.90;99.27,295.20;97.91,296.26;98.21,297.92;98.81,307.58;99.27,309.69;99.57,311.80;99.72,314.82;99.87,317.24;99.87,320.11;99.87,322.67;100.02,324.78;100.17,327.35;100.17,330.67;100.02,333.39;100.02,335.65;100.02,338.22;99.57,340.48;95.95,342.45;92.62,343.96;89.30,344.86;85.98,347.58;83.27,349.54;80.40,351.96;77.38,354.67;74.81,357.84;72.40,360.00;70.13,357.54;70.28,354.52;70.44,350.75;69.83,347.43;68.17,344.26;65.30,340.18;63.04,337.92;59.72,335.65;56.55,333.99;53.68,332.33;50.21,332.33;46.43,332.33;42.51,331.43;39.64,329.01;37.53,326.29" z_order="0">
+      <attribute name="hand_only">false</attribute>
+    </polygon>
+    <polyline label="content_white" occluded="0" source="manual" points="296.33,114.25;298.03,115.95;297.33,117.65;295.23,118.05;293.93,116.85;294.03,115.15;296.23,111.75;300.43,115.75;300.43,117.45;301.73,114.25;303.03,113.45;304.93,113.95;305.83,116.55;306.13,119.75" z_order="0">
+    </polyline>
+    <polygon label="board" occluded="0" source="manual" points="113.30,237.00;114.00,278.90;178.40,280.70;287.00,282.00;430.90,285.60;520.40,285.80;520.20,243.50" z_order="0">
+    </polygon>
+    <polyline label="content_white" occluded="0" source="manual" points="165.13,113.75;162.53,116.15;160.53,116.75;160.13,114.65;160.63,112.45;162.93,110.15;164.53,110.35;165.23,112.45;165.33,115.75;166.33,116.95;167.93,116.95;169.33,116.45" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="495.39,116.63;494.69,114.73;492.19,114.13;490.39,115.33;489.59,118.43;489.89,122.93;490.89,127.23;490.79,131.93" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="309.44,73.57;307.74,75.67;306.04,74.37;306.94,71.77;308.64,70.37;310.04,71.27;310.14,74.37;311.44,76.17;313.24,76.77" z_order="0">
+    </polyline>
+    <polygon label="board" occluded="0" source="manual" points="575.67,0.00;575.61,91.27;640.00,91.58;640.00,0.00" z_order="0">
+    </polygon>
+    <polyline label="content_white" occluded="0" source="manual" points="418.89,115.53;422.29,115.33;423.09,116.33;420.19,120.13;420.19,122.43;424.29,122.73" z_order="0">
+    </polyline>
+    <points label="content_white" occluded="0" source="manual" points="219.82,61.93" z_order="0">
+    </points>
+    <polyline label="content_white" occluded="0" source="manual" points="173.73,185.57;176.23,185.87;178.43,187.87;177.93,189.87;176.33,190.77;174.13,190.57" z_order="0">
+    </polyline>
+    <points label="visible_corner" occluded="0" source="manual" points="517.67,235.00" z_order="0">
+    </points>
+    <polyline label="content_white" occluded="0" source="manual" points="151.23,108.85;154.53,109.65;156.83,111.35;156.73,113.45;155.53,114.85;153.43,115.75;150.83,116.45" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="188.88,151.35;196.08,151.35" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="483.09,120.53;480.89,120.53;479.09,122.03;479.39,123.53;480.49,124.73;483.09,124.63;484.49,123.83;484.29,122.13;483.29,120.43" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="219.74,69.87;219.74,74.57;221.94,76.07;223.84,76.57;226.34,75.17" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="238.98,147.95;236.48,150.75;236.58,153.95;237.78,155.45;239.98,156.45;241.98,155.15;243.18,152.35;242.38,149.95;240.68,148.55;239.28,147.75" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="173.03,181.37;176.63,203.87" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="274.48,147.55;277.48,146.45;279.58,147.55;282.88,150.05;278.08,151.05;282.68,154.75;282.38,156.45;277.68,156.95" z_order="0">
+    </polyline>
+    <polygon label="board" occluded="0" source="manual" points="640.00,102.70;576.62,101.53;575.95,294.87;640.00,296.51" z_order="0">
+    </polygon>
+    <points label="content_white" occluded="0" source="manual" points="172.80,64.30" z_order="0">
+    </points>
+    <polyline label="content_white" occluded="0" source="manual" points="284.83,102.95;285.13,115.65;286.03,119.05;288.13,120.65" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="169.78,140.75;177.88,148.05;181.28,151.95;181.78,153.85;180.18,156.95;175.18,159.95;169.28,164.85" z_order="0">
+    </polyline>
+    <points label="visible_picture_edge" occluded="0" source="manual" points="639.36,296.06" z_order="0">
+    </points>
+    <polyline label="content_white" occluded="0" source="manual" points="239.83,116.45;237.93,117.75;234.93,117.55;233.93,115.75;234.63,113.95;236.93,112.15;238.63,111.65;240.33,114.15;240.43,116.95;242.23,119.75" z_order="0">
+    </polyline>
+    <points label="invisible_corner" occluded="0" source="manual" points="577.10,294.90" z_order="0">
+    </points>
+    <polyline label="content_white" occluded="0" source="manual" points="437.29,107.63;437.39,119.23;438.79,120.63;441.49,120.13;442.99,119.03" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="341.64,77.47;341.74,72.37;343.74,71.47;346.04,72.77;346.44,75.87;346.84,77.67" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="283.93,113.45;290.93,112.55" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="399.09,142.43;396.29,145.13;394.19,144.43;393.59,142.83;395.49,139.73;397.29,139.23;399.29,139.43;399.49,144.73;401.09,146.13;402.59,146.03" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="150.84,67.87;150.84,75.07;151.84,77.17;154.24,77.77;156.04,75.57;155.94,68.37;156.84,77.87;156.74,83.07;155.84,86.77;154.94,88.87" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="349.79,111.63;348.99,112.53;346.99,112.73;346.79,111.33;347.79,109.63;348.89,108.73;350.49,108.63;352.09,110.13;353.09,112.03;353.49,114.13;352.59,116.43;350.99,118.73;348.99,119.73;347.19,119.63;346.49,118.63;346.59,117.33;348.29,115.93;350.19,116.53;352.39,118.33;353.79,119.83;355.09,120.73" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="219.08,144.15;219.08,148.05;217.38,152.75;215.08,155.65;212.88,155.25;210.68,152.95;210.48,150.05;213.78,146.55;215.58,146.95;217.48,149.25;218.28,152.65;219.18,155.05;221.18,156.05;222.78,156.65" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="182.43,186.97;182.63,190.37;184.73,192.17;185.83,189.07;187.83,188.37;189.73,190.17;189.83,193.67;190.83,189.37;192.63,189.47;193.53,191.97;195.73,193.97;197.73,194.57" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="452.89,152.83;452.99,149.23;455.89,149.03;456.59,152.33;458.09,153.23;459.59,152.13" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="242.63,193.77;242.73,190.67;244.23,189.07;245.83,189.77;247.63,192.27" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="166.44,68.97;163.34,70.17;161.24,70.97;160.14,72.37;162.34,74.37;167.34,74.57;168.10,76.20;165.10,78.80;161.50,81.00" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="139.84,69.97;142.24,68.87;143.54,70.27;145.24,74.77;146.04,77.47;148.44,78.37" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="194.34,73.67;191.54,76.77;190.24,76.47;190.54,74.07;192.04,72.07;194.44,69.77;194.54,73.67;196.04,75.87;197.24,76.47;198.84,76.07;201.44,72.77;201.54,54.47;202.24,73.57;203.24,75.37;204.44,75.87" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="212.33,115.55;220.53,115.55" z_order="0">
+    </polyline>
+    <points label="content_white" occluded="0" source="manual" points="447.88,113.03" z_order="0">
+    </points>
+    <polyline label="content_white" occluded="0" source="manual" points="133.33,100.25;130.53,101.55;126.43,104.55;124.43,107.65;122.93,110.65;122.63,114.25;123.83,118.25;125.33,119.95;127.43,121.75;129.73,122.55;132.83,122.45;135.63,121.05;137.23,119.25;138.73,115.95;138.93,112.15;138.33,107.75;137.03,104.85;134.93,102.35;133.40,100.30" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="433.19,120.63;431.29,121.73;429.99,121.63;429.29,119.73;431.09,118.23;433.19,117.83;433.99,119.63;434.59,122.33;436.39,122.83;438.19,122.43" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="437.39,115.53;442.69,115.43" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="412.69,116.83;413.69,120.53;415.19,122.83" z_order="0">
+    </polyline>
+    <points label="visible_picture_edge" occluded="0" source="manual" points="638.93,0.00" z_order="0">
+    </points>
+    <polyline label="content_white" occluded="0" source="manual" points="229.98,140.35;230.68,160.25" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="459.99,122.73;460.59,119.33;462.99,120.83;463.70,122.40;464.69,123.63" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="204.23,111.15;202.23,111.65;200.03,113.45;199.53,115.45;201.33,116.85;205.13,116.85;207.83,116.35;207.63,114.45;206.03,112.35;204.53,111.25" z_order="0">
+    </polyline>
+    <points label="visible_picture_edge" occluded="0" source="manual" points="574.86,0.00" z_order="0">
+    </points>
+    <polyline label="content_white" occluded="0" source="manual" points="143.53,180.87;142.83,179.17;141.13,178.17;138.73,177.77;134.93,178.77;132.73,180.87;131.43,183.27;130.83,187.27;131.43,192.17;133.33,194.97;136.13,197.37;138.23,198.47;141.13,198.57;143.43,196.17;145.43,192.87;146.33,189.77;146.43,185.47;144.63,182.87;141.83,180.77" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="256.23,113.35;259.33,113.05;261.53,114.45;262.73,115.95;262.43,118.35;260.13,119.65;256.43,120.05" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="220.23,107.05;219.93,104.35;218.03,102.45;215.63,102.65;213.63,104.55;213.13,108.35;213.63,113.05;215.23,121.65;216.33,128.15" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="260.18,152.25;267.98,151.75" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="277.40,146.70;277.58,163.35" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="305.53,192.67;303.43,194.07;303.33,195.97;305.93,197.47;308.33,196.17;307.23,193.87;305.63,192.67" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="182.03,96.65;183.33,115.85;183.83,110.75;185.93,111.15;186.73,113.95;188.33,118.75" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="389.59,102.43;390.69,105.43;391.69,121.53" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="171.03,94.95;170.93,108.55;171.93,112.25;173.33,114.95;175.63,116.85;177.93,118.45;179.83,118.85" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="255.43,104.05;257.43,130.85" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="189.38,154.75;195.68,154.55" z_order="0">
+    </polyline>
+    <points label="content_white" occluded="0" source="manual" points="186.23,183.17" z_order="0">
+    </points>
+    <polyline label="content_white" occluded="0" source="manual" points="385.49,117.43;383.29,119.43;383.59,121.73;385.19,122.23;387.19,121.63;387.99,120.13;387.09,118.73;385.79,117.23" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="127.24,79.97;126.74,55.87;125.94,47.77;129.34,48.17;131.84,49.47;133.74,51.37;134.64,52.97;134.64,55.57;133.14,57.77;131.14,59.97;128.44,62.47;126.84,64.37" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="257.93,190.57;261.03,190.37;261.83,188.97;261.33,187.37;258.93,186.87;257.23,187.67;256.33,190.17;258.13,192.57;260.63,193.67;262.53,193.97" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="489.89,125.33;495.79,125.63" z_order="0">
+    </polyline>
+    <polygon label="visible_corner" occluded="0" source="manual" points="109.60,39.80;519.50,42.20;518.90,236.70;108.90,228.60" z_order="0">
+    </polygon>
+    <points label="visible_picture_edge" occluded="0" source="manual" points="639.36,102.14" z_order="0">
+    </points>
+    <polyline label="content_white" occluded="0" source="manual" points="405.59,123.23;404.99,117.73;407.09,117.43;408.39,116.13" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="372.89,115.53;375.59,114.43;378.19,115.53;379.59,116.73;379.79,118.93;379.09,120.73;377.39,121.93;375.39,122.93" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="138.14,45.87;139.14,56.37;139.94,73.57;140.34,79.77" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="163.83,201.07;200.73,202.27" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="334.44,71.07;331.74,73.57;330.94,75.57;332.74,76.87;335.84,76.67;336.94,74.67;336.24,72.67;334.94,71.07" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="444.69,147.13;443.79,148.93;445.69,151.23;447.99,151.33;448.29,149.83;446.99,148.23;444.69,147.03" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="292.88,140.65;293.38,152.45;293.90,158.20" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="208.93,189.87;206.73,191.47;208.13,192.97;209.93,194.17;212.13,193.57;212.63,191.67;211.33,190.27;208.23,188.37" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="445.39,117.63;445.89,120.73;448.29,122.63" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="433.49,146.63;438.99,146.43" z_order="0">
+    </polyline>
+    <points label="visible_corner" occluded="0" source="manual" points="519.82,42.80" z_order="0">
+    </points>
+    <polyline label="content_white" occluded="0" source="manual" points="400.19,119.13;397.69,120.93;396.69,120.53;396.49,118.73;398.19,117.13;399.69,116.53;400.69,117.93;400.79,121.03;402.19,122.73;403.09,123.53" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="151.33,131.25;151.53,112.95;152.33,106.15" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="222.73,185.37;220.23,182.57;217.53,182.57;216.23,183.97;216.43,189.17;219.83,198.87;219.53,201.17" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="355.34,71.27;352.44,71.07;351.04,72.37;352.44,74.07;354.74,75.77;354.24,77.37;350.44,77.07" z_order="0">
+    </polyline>
+    <points label="visible_picture_edge" occluded="0" source="manual" points="109.62,0.00" z_order="0">
+    </points>
+    <polyline label="content_white" occluded="0" source="manual" points="244.18,141.15;253.98,150.35;253.28,153.35;248.28,158.45" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="129.83,105.35;129.83,116.95" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="227.94,69.57;228.84,75.97;229.44,71.57;231.84,70.57;234.04,72.67;234.14,76.77;234.44,72.97;236.64,70.97;237.44,71.87;237.54,74.47;238.84,76.37" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="278.63,114.55;275.83,116.45;275.63,118.85;277.33,120.05;280.13,118.95;280.23,116.55;278.83,114.45" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="300.48,152.05;302.78,148.65;302.98,152.85;303.38,156.55;300.48,156.05" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="266.23,181.27;267.03,189.37;268.63,194.37" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="295.63,196.07;295.93,192.67;297.63,191.77;300.03,191.87" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="265.03,98.95;267.33,119.35;267.93,115.75;269.53,114.85;270.93,120.15" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="169.53,184.07;165.73,184.67;170.03,188.87;167.73,191.27;162.03,190.97" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="296.24,71.37;304.04,70.77" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="455.29,117.93;453.09,119.43;452.69,121.63;454.19,123.13;456.39,122.53;456.19,120.53;455.59,117.93" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="298.34,60.77;298.94,75.17;300.74,77.57;303.14,76.77" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="153.68,147.95;156.88,142.75;158.18,142.65;157.78,148.75;158.68,152.75;160.38,154.95;161.98,155.35;164.58,152.75;168.48,147.25" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="358.69,108.13;356.69,105.23;350.79,105.43;348.79,106.13;346.29,107.63;344.49,109.53;343.09,111.83;342.59,115.13;343.29,118.63;344.89,121.03;346.59,122.93;349.29,124.73;352.39,125.53;355.79,125.53;357.49,124.23;359.49,122.23;360.69,120.03;361.19,118.33;361.49,115.73;361.59,112.53;360.49,109.53" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="171.53,207.07;201.93,206.87" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="250.54,59.67;251.34,75.47" z_order="0">
+    </polyline>
+    <points label="visible_corner" occluded="0" source="manual" points="109.20,228.10" z_order="0">
+    </points>
+    <polyline label="content_white" occluded="0" source="manual" points="434.99,138.03;435.29,149.33;438.19,151.93;441.29,151.93" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="242.34,64.37;243.54,78.77;243.84,87.67" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="187.24,71.67;186.84,69.37;185.74,68.17;184.24,68.87;182.24,71.67;180.94,73.77;181.54,76.57;185.54,77.37" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="267.34,76.87;265.84,70.07;269.04,71.07;269.74,72.47;270.24,75.67;269.84,72.27;272.14,70.67;273.14,71.37;274.14,75.77" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="315.34,60.57;315.64,73.87;317.44,76.07;320.24,75.77" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="215.63,191.97;221.03,192.07" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="411.29,141.83;413.19,142.13;415.20,143.80;415.40,145.80;413.89,147.13;411.79,147.83" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="417.99,133.33;418.99,136.93;420.39,148.33;420.79,145.23;422.39,145.53;422.59,147.93;424.39,150.73" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="148.98,138.05;148.88,150.75;150.68,159.55" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="271.13,191.27;275.03,193.57;277.03,193.47;277.53,191.87;276.13,190.57;273.73,190.27;272.93,193.27;274.13,194.97;276.73,195.57" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="238.53,191.87;236.03,193.67;233.73,193.57;232.63,192.07;233.43,190.27;235.43,189.47;237.03,189.27;238.73,190.47;239.73,193.77;240.73,194.87" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="314.34,69.97;318.70,69.90" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="172.14,69.87;171.94,74.47;172.94,76.17;174.24,77.27;176.64,77.57;177.84,76.17" z_order="0">
+    </polyline>
+    <points label="visible_picture_edge" occluded="0" source="manual" points="639.79,91.39" z_order="0">
+    </points>
+    <polyline label="content_white" occluded="0" source="manual" points="253.44,71.67;256.24,72.47;259.34,72.67;260.84,72.17;260.24,70.27;258.64,69.47;256.64,69.87;255.34,72.07;255.64,74.27;257.64,75.67;259.04,76.57;261.54,76.67" z_order="0">
+    </polyline>
+    <polygon label="board" occluded="0" source="manual" points="110.46,0.00;110.46,31.10;522.46,35.19;523.30,0.00" z_order="0">
+    </polygon>
+    <polyline label="content_white" occluded="0" source="manual" points="307.28,144.05;311.08,146.55;313.98,150.45;314.08,152.85;312.58,155.35;308.18,160.05" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="134.13,183.87;134.53,182.47;138.43,182.47;140.53,183.97;140.43,186.47;135.73,188.67;139.13,189.17;140.73,190.87;140.33,193.47;139.13,194.67;135.93,194.47" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="374.99,110.43;375.49,134.43" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="286.04,71.07;287.44,77.77;287.54,73.87;288.74,72.47;290.74,72.67;290.84,76.17;292.64,77.17" z_order="0">
+    </polyline>
+    <points label="content_white" occluded="0" source="manual" points="325.54,66.66" z_order="0">
+    </points>
+    <polyline label="content_white" occluded="0" source="manual" points="285.23,190.67;283.43,189.67;281.83,190.77;280.13,193.07;281.23,194.97;282.63,196.27;284.73,196.87" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="289.03,184.87;289.73,191.87;291.23,197.97" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="242.84,72.27;245.34,72.37;247.44,73.67;247.24,75.57;246.24,76.77;243.44,77.37" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="410.69,136.93;411.39,146.63;414.79,160.13" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="323.04,72.77;323.24,74.97;325.14,75.97;326.94,75.27" z_order="0">
+    </polyline>
+    <points label="visible_picture_edge" occluded="0" source="manual" points="522.83,0.23" z_order="0">
+    </points>
+    <polyline label="content_white" occluded="0" source="manual" points="429.09,146.73;427.59,148.33;427.69,150.33;429.59,150.83;430.99,149.73;430.29,147.63;429.09,146.83" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="171.23,109.75;176.33,109.55" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="163.98,143.35;161.78,149.95;160.98,154.55;159.78,164.65" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="263.58,149.05;264.38,155.75" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="277.54,73.47;281.14,73.67;283.14,72.27;282.34,71.17;280.94,71.37;278.84,73.47;278.34,75.87;279.64,77.37" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="289.10,190.80;292.13,190.67" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="359.14,85.67;331.74,85.47;313.14,83.47;264.74,83.87;235.44,84.47;214.03,84.85;187.13,84.65;166.23,84.65;147.33,84.95;130.43,85.85;119.83,86.95;114.03,88.75" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="311.43,193.67;312.83,195.07;312.93,197.97;313.73,194.67;315.43,193.97;317.83,198.47" z_order="0">
+    </polyline>
+    <points label="visible_corner" occluded="0" source="manual" points="108.76,38.07" z_order="0">
+    </points>
+  </image>
+</annotations>

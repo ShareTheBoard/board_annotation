@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <task>
+      <id>3309</id>
+      <name>Ciemna_WJ_1.mp4_frame_900</name>
+      <size>1</size>
+      <mode>annotation</mode>
+      <overlap>0</overlap>
+      <bugtracker/>
+      <created>2022-02-28 08:49:55.693466+00:00</created>
+      <updated>2022-04-15 21:12:34.244304+00:00</updated>
+      <start_frame>0</start_frame>
+      <stop_frame>0</stop_frame>
+      <frame_filter/>
+      <labels>
+        <label>
+          <name>content</name>
+          <color>#80f8bb</color>
+          <attributes>
+            <attribute>
+              <name>Difficult</name>
+              <mutable>False</mutable>
+              <input_type>checkbox</input_type>
+              <default_value>false</default_value>
+              <values>false</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>person</name>
+          <color>#c06060</color>
+          <attributes>
+            <attribute>
+              <name>hand_only</name>
+              <mutable>False</mutable>
+              <input_type>checkbox</input_type>
+              <default_value>false</default_value>
+              <values>false</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>visible_corner</name>
+          <color>#2a7dd1</color>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>invisible_corner</name>
+          <color>#3d3df5</color>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>content_red</name>
+          <color>#fa3253</color>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>content_white</name>
+          <color>#3df53d</color>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>content_blue</name>
+          <color>#3d3df5</color>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>content_green</name>
+          <color>#24b353</color>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>reflection</name>
+          <color>#f078f0</color>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>invisible_mid_corner</name>
+          <color>#89a408</color>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>visible_mid_corner</name>
+          <color>#64be70</color>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>invisible_picture_edge</name>
+          <color>#676770</color>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>visible_picture_edge</name>
+          <color>#9e96c3</color>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>board</name>
+          <color>#3d3df5</color>
+          <attributes>
+          </attributes>
+        </label>
+      </labels>
+      <segments>
+        <segment>
+          <id>3289</id>
+          <start>0</start>
+          <stop>0</stop>
+          <url>http://cvat.sharetheboard.com/?id=3289</url>
+        </segment>
+      </segments>
+      <owner>
+        <username>w_jakubowska</username>
+        <email>weronika.jakubowska@poczta.onet.pl</email>
+      </owner>
+      <assignee>
+        <username>w_jakubowska</username>
+        <email>weronika.jakubowska@poczta.onet.pl</email>
+      </assignee>
+    </task>
+    <dumped>2023-10-23 09:19:25.336788+00:00</dumped>
+    <frame_source type="video" path="video/Ciemna_WJ_1.mp4">
+      <video name="Ciemna_WJ_1.mp4" frame="900"/>
+    </frame_source>
+  </meta>
+  <image id="0" name="Ciemna_WJ_1.mp4_frame_900.png" width="640" height="360">
+    <polygon label="board" occluded="0" source="manual" points="0.00,0.00;95.45,0.00;95.65,106.19;0.00,105.99" z_order="0">
+    </polygon>
+    <polygon label="board" occluded="0" source="manual" points="0.00,112.96;96.88,114.12;98.53,292.34;0.00,295.66" z_order="0">
+    </polygon>
+    <polygon label="board" occluded="0" source="manual" points="150.87,114.26;152.02,294.10;540.94,295.82;543.36,115.64" z_order="0">
+    </polygon>
+    <polygon label="board" occluded="0" source="manual" points="640.00,115.36;595.86,115.71;594.79,296.31;640.00,296.66" z_order="0">
+    </polygon>
+    <polygon label="board" occluded="0" source="manual" points="593.71,0.00;593.71,106.40;640.00,107.00;640.00,0.00" z_order="0">
+    </polygon>
+    <polygon label="board" occluded="0" source="manual" points="148.10,0.00;148.30,105.10;544.50,105.50;544.00,0.00" z_order="0">
+    </polygon>
+    <points label="visible_picture_edge" occluded="0" source="manual" points="95.55,0.38;0.00,0.00;0.05,106.82;0.05,113.45;148.44,0.05;545.01,0.22;593.42,0.22;640.00,0.55;639.84,106.16;639.84,115.11;639.84,295.66" z_order="0">
+    </points>
+    <points label="invisible_picture_edge" occluded="0" source="manual" points="0.50,296.10" z_order="0">
+    </points>
+  </image>
+</annotations>

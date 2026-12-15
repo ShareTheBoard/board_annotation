@@ -1,0 +1,491 @@
+<?xml version="1.0" encoding="utf-8"?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <task>
+      <id>3495</id>
+      <name>YT_dark_KZ_29.1.mp4_frame_750</name>
+      <size>1</size>
+      <mode>annotation</mode>
+      <overlap>0</overlap>
+      <bugtracker/>
+      <created>2022-03-04 15:27:29.699110+00:00</created>
+      <updated>2022-04-17 09:35:56.062717+00:00</updated>
+      <start_frame>0</start_frame>
+      <stop_frame>0</stop_frame>
+      <frame_filter/>
+      <labels>
+        <label>
+          <name>content</name>
+          <color>#80f8bb</color>
+          <attributes>
+            <attribute>
+              <name>Difficult</name>
+              <mutable>False</mutable>
+              <input_type>checkbox</input_type>
+              <default_value>false</default_value>
+              <values>false</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>person</name>
+          <color>#c06060</color>
+          <attributes>
+            <attribute>
+              <name>hand_only</name>
+              <mutable>False</mutable>
+              <input_type>checkbox</input_type>
+              <default_value>false</default_value>
+              <values>false</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>visible_corner</name>
+          <color>#2a7dd1</color>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>invisible_corner</name>
+          <color>#3d3df5</color>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>content_red</name>
+          <color>#fa3253</color>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>content_white</name>
+          <color>#3df53d</color>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>content_blue</name>
+          <color>#3d3df5</color>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>content_green</name>
+          <color>#24b353</color>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>reflection</name>
+          <color>#f078f0</color>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>invisible_mid_corner</name>
+          <color>#89a408</color>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>visible_mid_corner</name>
+          <color>#64be70</color>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>invisible_picture_edge</name>
+          <color>#676770</color>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>visible_picture_edge</name>
+          <color>#9e96c3</color>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>board</name>
+          <color>#3d3df5</color>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>difficult</name>
+          <color>#80f8bb</color>
+          <attributes>
+            <attribute>
+              <name>Difficult</name>
+              <mutable>False</mutable>
+              <input_type>checkbox</input_type>
+              <default_value>false</default_value>
+              <values>false</values>
+            </attribute>
+          </attributes>
+        </label>
+      </labels>
+      <segments>
+        <segment>
+          <id>3475</id>
+          <start>0</start>
+          <stop>0</stop>
+          <url>http://cvat.sharetheboard.com/?id=3475</url>
+        </segment>
+      </segments>
+      <owner>
+        <username>k_zuber</username>
+        <email>zuber.karolina96@gmail.com</email>
+      </owner>
+      <assignee>
+        <username>f_nawrocki</username>
+        <email>nawrocki.fil@gmail.com</email>
+      </assignee>
+    </task>
+    <dumped>2023-10-23 09:17:06.633938+00:00</dumped>
+    <frame_source type="video" path="video/YT_dark_KZ_29.1.mp4">
+      <video name="YT_dark_KZ_29.1.mp4" frame="750"/>
+    </frame_source>
+  </meta>
+  <image id="0" name="YT_dark_KZ_29.1.mp4_frame_750.png" width="854" height="480">
+    <polygon label="board" occluded="0" source="manual" points="459.34,440.47;0.03,427.40;0.00,84.84;459.34,78.62" z_order="0">
+    </polygon>
+    <polygon label="board" occluded="0" source="manual" points="472.20,79.10;854.00,74.60;853.90,452.10;472.60,441.10" z_order="0">
+    </polygon>
+    <polygon label="difficult" occluded="0" source="manual" points="197.88,418.94;196.50,435.83;251.77,438.13;252.69,420.47;197.88,418.94" z_order="0">
+      
+    </polygon>
+    <polygon label="difficult" occluded="0" source="manual" points="302.07,421.66;302.07,439.12;401.10,442.88;400.66,424.09;302.07,421.66" z_order="0">
+      
+    </polygon>
+    <polygon label="person" occluded="0" source="manual" points="532.08,480.00;530.08,463.00;534.07,454.25;533.92,446.88;535.30,435.06;537.45,422.93;537.45,403.28;537.91,380.72;537.45,376.88;536.07,374.42;534.07,373.96;531.00,374.11;526.86,376.26;521.48,378.87;512.27,381.64;502.91,384.55;499.23,384.86;491.70,384.25;486.79,382.86;482.34,379.64;479.73,374.58;477.89,364.90;482.34,355.85;493.55,340.50;510.12,325.61;521.48,313.02;525.32,304.11;531.62,302.89;538.06,296.59;543.44,296.13;546.20,293.98;550.65,293.68;556.79,275.25;571.99,262.21;569.23,257.75;567.23,252.84;568.61,245.01;570.15,230.43;569.38,216.77;573.83,205.41;580.43,198.04;592.56,188.83;606.07,186.22;617.27,186.37;626.49,192.21;635.39,200.49;643.99,213.85;646.90,225.98;652.89,230.58;651.51,242.25;650.43,245.47;649.82,257.60;647.82,269.27;646.60,277.56;643.06,285.69;645.83,290.14;651.51,290.30;659.64,294.75;680.83,302.89;684.67,306.11;689.12,314.25;691.57,321.46;697.25,328.83;697.71,346.79;698.79,367.21;704.47,388.85;708.00,398.22;708.15,402.82;707.54,404.36;705.85,405.28;706.31,415.41;702.63,416.94;704.01,425.39;704.32,431.99;703.39,436.29;699.40,443.04;695.10,445.30;686.50,445.60;675.76,446.11;677.45,469.44;676.68,480.00;532.08,480.00" z_order="0">
+      <attribute name="hand_only">false</attribute>
+    </polygon>
+    <polyline label="content_white" occluded="0" source="manual" points="210.20,306.10;232.90,308.00" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="222.05,309.62;226.25,334.12" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="240.25,321.42;251.75,321.42" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="237.35,315.82;250.05,316.32" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="258.60,304.60;258.46,316.12;259.75,328.72" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="265.40,310.10;265.00,315.70;265.60,319.50;267.10,322.70;268.50,324.60;270.20,325.50;272.30,325.30;273.40,324.10;274.20,320.30;274.40,312.80;274.20,307.80;272.70,305.90;270.20,305.40;267.70,305.70;266.60,306.60;265.60,308.40;265.40,310.30" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="277.11,305.79;277.61,307.59;278.41,308.59;279.81,309.09;280.61,308.59;281.11,306.49;281.01,304.19;280.21,303.09;279.31,302.79;277.81,303.19;277.21,304.09;277.21,305.89" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="290.61,307.79;289.51,306.49;288.01,305.49;286.21,305.29;284.71,305.99;283.51,308.19;282.81,310.89;283.11,314.99;284.31,318.09;286.11,320.29;288.31,321.19;290.41,321.59;292.21,321.69" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="144.70,164.90;130.90,183.10" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="160.98,166.76;148.38,178.16" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="175.48,163.26;161.38,176.96" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="141.38,177.16;132.58,189.06" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="141.28,187.36;133.58,196.66;131.18,201.86" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="141.60,198.40;131.50,212.20" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="142.20,213.60;136.10,220.30;134.00,223.60;132.90,226.40" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="142.80,228.60;132.90,241.10" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="143.60,240.50;130.40,253.80" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="147.66,249.70;138.86,260.00" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="158.76,253.80;151.26,260.90" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="186.10,255.50;176.10,265.70" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="172.57,254.07;165.67,262.17" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="223.00,258.20;214.20,266.70" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="208.35,256.87;200.25,265.28" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="197.75,255.97;188.95,264.97" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="232.15,259.08;226.25,265.47" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="243.85,259.97;238.25,266.67" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="256.40,261.00;249.55,270.37" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="265.90,239.80;259.20,246.60" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="266.54,227.32;257.34,235.62" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="265.44,215.22;259.60,220.50;257.04,221.42" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="262.64,201.92;258.34,205.92;254.84,208.22" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="263.34,193.92;259.94,196.92;258.14,198.12;254.74,199.42" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="261.70,180.50;254.10,186.40" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="261.49,173.58;253.59,178.48" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="232.40,165.00;219.50,175.60" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="249.60,165.50;234.33,175.44" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="193.70,164.00;180.10,175.80" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="217.27,163.60;211.67,164.79;204.47,168.29;195.37,173.70" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="193.40,139.52;203.12,138.32;219.08,138.92;241.16,140.36;240.92,125.96" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="194.96,139.16;194.96,169.52;196.40,212.60" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="181.30,202.70;178.50,217.80;177.60,230.60;197.40,212.60;205.80,206.20;214.00,202.00;214.30,231.20;197.20,213.10;192.40,209.50;181.30,202.60" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="144.40,178.30;184.30,176.20;218.80,176.10;253.00,177.20;253.70,197.40;254.90,229.90;256.00,259.50" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="142.50,252.30;177.30,254.50;218.30,257.40;249.00,260.00;264.00,261.00" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="142.20,176.20;142.00,191.40;142.60,212.60;144.70,252.60" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="324.32,164.24;335.50,190.40;339.92,165.44" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="362.07,190.58;361.35,165.02" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="360.15,166.94;370.47,187.82;375.27,164.90" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="363.10,199.90;371.00,204.10" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="359.07,205.68;373.07,205.88" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="342.37,203.88;357.97,203.98" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="350.97,203.88;340.97,220.78" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="348.90,209.70;355.00,216.90" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="350.08,209.77;350.58,224.57" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="366.68,205.67;366.58,217.17" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="369.90,205.90;369.68,216.07" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="363.27,211.47;361.97,212.87;361.67,214.27;362.47,215.17;364.17,215.47;367.07,214.67;370.07,213.87;371.67,213.77;372.57,214.77;372.17,215.57;370.77,216.97;367.47,218.57;366.37,218.87;365.67,219.67;365.47,220.97;366.27,222.67;367.87,223.97;373.07,228.97" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="365.67,219.17;368.67,220.17;369.80,221.00;370.07,222.27;369.77,223.37;368.37,225.27;367.27,226.47;366.07,226.77;364.97,226.77" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="520.18,113.06;542.25,152.07" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="542.81,114.68;521.06,154.44" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="576.20,128.70;589.10,127.50" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="581.90,125.10;580.53,134.76;579.83,148.26" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="605.03,128.06;605.62,143.76" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="615.72,126.86;616.03,146.26" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="610.03,134.86;613.12,132.96;621.42,132.76" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="643.88,128.48;645.20,143.12" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="648.21,130.66;649.41,128.74;658.05,128.50" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="655.90,138.90;654.33,141.58;652.29,143.74;650.61,144.58;649.89,143.98;649.41,143.26;649.29,141.82;649.89,140.02;651.45,138.46;653.25,137.86;656.10,138.80;656.61,140.98;654.93,126.82" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="634.00,123.70;636.90,126.90" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="625.71,130.78;627.21,129.18;629.91,128.78;632.11,128.88;633.11,129.78;633.41,131.48;633.21,133.48;631.81,135.48;630.11,137.48;628.91,138.88;628.71,139.98;629.01,141.28;630.51,142.48;634.01,144.08" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="584.41,137.98;584.91,136.28;586.21,135.48;589.11,135.18;591.91,135.68;592.91,137.28" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="585.51,143.18;586.31,144.88;588.21,145.78;590.61,145.88;592.91,144.88;594.11,143.38" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="577.20,187.60;584.70,188.10;588.10,189.60" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="578.63,194.49;584.13,194.59" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="604.83,185.89;603.13,180.39;604.43,180.29;608.83,185.59" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="625.43,182.49;626.13,191.69" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="576.93,200.69;577.13,182.79;577.63,180.19;578.23,179.49;579.73,178.89;582.03,179.09;584.33,180.29;586.43,182.79;587.53,186.89;588.13,191.99" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="615.80,184.50;617.90,184.10;620.00,184.40;621.40,185.00;621.90,186.20;622.50,187.90;622.50,189.00" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="644.70,187.27;652.20,188.27" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="657.80,182.17;660.00,183.57;663.30,183.87;666.40,183.47;668.80,182.87;669.90,181.07" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="645.80,195.80;646.80,197.00;648.50,198.00;650.60,198.00;653.30,196.70" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="641.43,178.06;640.40,183.00;639.13,190.66;638.83,195.16;639.03,203.16" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="635.83,181.86;642.13,183.76;648.23,183.66" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="662.93,179.56;661.43,190.66;661.03,196.56;661.53,202.56" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="688.90,184.90;702.20,185.60" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="685.13,181.38;685.03,190.68;685.73,194.68;687.13,199.38" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="666.73,189.98;668.73,188.68;671.03,188.38;672.83,188.68;674.73,189.98;675.43,190.88" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="666.83,197.28;667.73,198.78;669.53,199.48;672.43,199.58;674.13,199.58;676.33,198.48" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="695.03,179.78;695.83,192.18;696.73,198.38;697.93,203.18" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="719.30,177.40;720.40,179.70;722.00,181.10;725.00,183.20" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="716.03,176.48;715.93,179.08;716.33,180.88;717.53,181.98;719.53,182.68" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="707.23,181.88;712.93,181.88;713.93,182.38;714.93,183.48;714.93,184.58;713.83,185.88;710.63,189.78;709.43,191.48;709.53,192.98;709.83,194.28;711.43,195.78;713.43,197.18;717.53,198.18" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="730.40,182.70;742.40,183.30" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="732.02,189.00;743.02,188.79" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="737.92,177.50;736.42,183.79;735.62,188.70;735.72,193.29;736.62,196.29;738.42,198.50;740.32,199.00;742.32,198.20;743.32,196.90" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="719.80,128.60;741.10,127.40" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="750.19,117.44;773.29,114.04" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="764.29,108.44;775.19,138.24" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="775.29,122.74;773.99,128.24;764.99,137.04" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="753.19,119.94;752.79,140.34;752.89,134.04;754.99,130.44;758.19,127.54;760.89,126.74;762.19,127.44;762.69,129.24;762.49,131.74;760.49,135.24" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="792.40,128.10;787.40,139.40" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="787.34,111.95;785.34,117.95;784.54,122.04;784.14,125.75" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="788.94,124.35;791.14,123.75;793.84,123.75;796.44,124.45;798.34,126.15;798.84,127.75;799.14,129.54;799.04,131.75;798.24,134.04;796.44,135.54;794.64,136.04" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="792.64,112.45;795.44,112.75;799.34,114.65;805.84,121.75" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="813.74,121.25;820.54,120.95" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="821.34,127.95;814.54,135.45" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="812.64,112.54;817.04,113.15;821.34,114.95" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="823.70,112.20;841.90,109.30;837.00,111.80;829.60,118.60;829.90,120.00;838.60,119.10;840.80,117.60;845.30,123.10" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="830.83,124.17;830.83,134.97" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="824.03,107.67;825.93,106.27;829.63,106.07;837.73,107.07" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="835.53,124.37;835.63,128.77;837.03,130.97;838.73,132.37" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="841.83,124.27;841.73,128.37;843.93,130.57;847.13,131.87;851.23,131.67" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="853.93,113.07;853.23,115.37;853.43,117.27;854.00,120.17" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="723.60,153.90;725.00,151.80;726.40,150.20;728.20,149.40;730.50,149.90;732.60,151.10;735.40,152.70;737.80,153.00;740.00,152.50;743.50,151.20;746.90,149.80;749.00,149.30;751.20,149.80;752.70,150.80;754.30,152.00;756.20,152.70;758.50,152.20;761.30,150.50;763.00,149.20;764.40,148.90;766.80,150.70;768.80,152.20;771.10,153.30;772.90,152.80;775.20,151.10;776.70,150.10;778.20,149.80;779.40,150.30;780.70,151.50;783.10,152.70;785.10,152.40" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="809.10,152.40;811.60,151.00;815.60,150.50;817.90,150.80;821.50,153.80;823.10,154.40;825.70,153.30;831.20,149.80;833.10,148.60;834.50,148.50;836.00,149.80;838.60,152.10;840.20,153.00;841.90,153.00;843.90,152.50;847.40,151.10;849.40,150.00;851.40,150.10;853.70,150.70;853.80,150.80" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="650.60,251.50;660.10,253.80" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="674.34,256.21;677.14,258.41;687.44,258.51" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="709.04,250.01;709.14,255.11;710.30,257.30;710.94,262.71" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="654.64,248.81;657.14,258.91;657.04,261.21;656.04,262.41;655.04,263.11;653.84,262.31;652.64,260.81;652.34,259.41;652.94,258.11;654.44,257.31;657.54,257.91;662.94,259.71" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="690.94,246.51;695.04,247.51;699.44,249.41;701.34,252.21;702.84,255.81;702.94,258.41;702.44,261.01;700.54,264.41" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="732.90,246.50;741.00,248.30" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="734.52,255.03;741.32,254.93" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="734.42,262.83;735.42,264.03;736.92,263.93;743.32,259.83" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="715.92,252.53;717.92,251.43;719.72,251.13;721.62,252.13;723.02,254.23" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="718.72,259.43;719.92,261.33;721.22,262.23;722.92,262.73;726.42,262.53" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="749.30,250.50;754.30,250.20;756.20,249.40" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="747.73,244.81;753.43,244.41;754.70,245.20;754.93,246.51;754.03,247.31;752.73,247.61;751.83,248.21" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="751.63,242.11;751.13,256.11" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="748.73,261.01;751.23,254.91;756.43,259.61;759.13,261.01;762.43,262.41" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="772.93,242.41;773.13,260.31;772.73,263.51;771.93,264.91;770.73,265.81;769.43,265.61;767.03,264.21;765.03,262.51;764.53,260.71;764.93,259.21;766.63,258.61;769.33,258.11;773.23,258.11;778.13,259.81;781.23,261.31" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="763.83,245.21;778.23,250.11" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="765.43,251.61;767.83,253.71;770.73,254.61;775.53,254.81;777.93,253.81;780.03,251.91" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="804.10,246.10;816.10,248.20" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="790.47,241.24;795.17,247.54" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="789.77,248.84;788.47,251.04;787.97,253.44;788.97,255.64;791.77,258.14;792.77,259.84;793.07,261.54;791.97,266.04" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="809.80,247.10;807.50,253.70;807.00,256.40;807.20,259.40" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="822.28,254.35;815.08,254.35;813.98,255.25;814.18,258.45;814.58,264.55;813.28,267.05;811.88,268.25;810.38,268.05;809.68,266.05;808.78,263.85;809.18,262.55;810.88,262.75;812.68,263.15;819.68,267.55" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="839.80,262.00;840.20,265.50;841.20,267.60;842.50,269.50;842.80,272.00;841.50,274.40" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="828.85,258.92;828.05,264.92;828.85,268.12;829.85,270.92;831.85,273.32" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="732.00,333.20;738.93,336.07;739.89,337.35;740.32,339.49;739.57,342.04;738.51,344.18" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="699.75,333.77;715.64,333.98;741.86,338.89" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="764.00,333.20;770.00,333.20" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="762.59,322.94;772.39,326.64" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="777.79,323.44;786.89,326.94" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="778.29,329.64;786.89,332.04" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="806.89,317.04;813.89,324.54" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="777.19,336.14;775.69,350.04" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="806.49,335.54;820.39,341.44" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="775.90,319.60;775.70,330.90" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="777.28,317.70;781.08,318.20;784.78,319.30;786.88,321.10;787.68,323.30;786.58,330.00" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="800.48,325.76;821.96,333.20" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="838.40,328.10;854.00,330.87" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="853.76,332.60;853.64,356.48;853.88,363.80" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="807.14,328.20;803.66,339.12;801.98,344.52;801.26,352.20" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="767.40,365.50;787.10,364.80;800.90,365.10;812.70,365.60;827.20,368.40;844.30,372.00" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="781.91,338.50;782.01,347.00" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="787.30,342.50;784.10,349.00" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="761.40,347.00;763.50,347.60;765.80,347.30;771.10,343.70" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="773.78,347.43;781.68,348.43;788.58,350.63;792.48,350.83;796.78,349.53" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="782.38,335.13;786.28,338.73;788.18,340.93;789.68,343.23;789.98,345.43;790.28,350.83" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="810.68,332.13;810.08,338.63;810.18,341.23;811.08,342.63;812.18,341.73;816.18,337.53;815.98,345.73" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="806.28,343.03;814.28,348.03;815.08,349.23;815.08,350.53;814.58,351.53;813.48,351.83;811.98,351.73;808.18,348.23;814.88,354.83" z_order="0">
+    </polyline>
+    <points label="visible_picture_edge" occluded="0" source="manual" points="0.00,85.80;0.00,426.60;854.00,75.50;854.00,451.30" z_order="0">
+    </points>
+  </image>
+</annotations>
