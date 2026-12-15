@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <annotations>
   <version>1.1</version>
   <meta>
@@ -8,12 +8,12 @@
       <size>1</size>
       <mode>annotation</mode>
       <overlap>0</overlap>
-      <bugtracker/>
+      <bugtracker />
       <created>2022-02-27 11:06:04.932488+00:00</created>
       <updated>2022-03-07 16:04:17.393357+00:00</updated>
       <start_frame>0</start_frame>
       <stop_frame>0</stop_frame>
-      <frame_filter/>
+      <frame_filter />
       <labels>
         <label>
           <name>content</name>
@@ -133,7 +133,7 @@
     </task>
     <dumped>2023-10-23 09:19:29.272383+00:00</dumped>
     <frame_source type="video" path="video/blackboard_012.mp4">
-      <video name="blackboard_012.mp4" frame="600"/>
+      <video name="blackboard_012.mp4" frame="600" />
     </frame_source>
   </meta>
   <image id="0" name="blackboard_012.mp4_frame_600.png" width="1280" height="720">
@@ -436,5 +436,5 @@
     </polyline>
     <polyline label="content_white" occluded="0" source="manual" points="1120.07,378.04;1116.47,387.34;1113.57,398.84;1110.87,412.14;1106.87,428.34;1102.97,441.64;1101.17,453.64" z_order="0">
     </polyline>
-  </image>
+  <polygon label="content" source="manual" occluded="0" z_order="0" points="26.7826515387529,128.352648396649;1272.81700508234,150.871340670509;1270.7319918878,563.297006811837;20.1104432390167,551.20368594002"><attribute name="Difficult">false</attribute></polygon><polygon label="content" source="manual" occluded="0" z_order="0" points="18.4423983225822,0.746715966775414;1279.48926110541,0.746715966775414;1277.40409519621,73.723962628433;18.4423983225822,49.1201998920308"><attribute name="Difficult">false</attribute></polygon><polygon label="content" source="manual" occluded="0" z_order="0" points="19.2764207807995,63.2986484943862;1276.57012046132,90.4044690607743;1278.23822264575,132.939776689177;19.2764207807995,108.336033042107"><attribute name="Difficult">false</attribute></polygon></image>
 </annotations>
