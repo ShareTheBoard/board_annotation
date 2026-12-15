@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <task>
+      <id>3182</id>
+      <name>YT_dark_KZ_12.1.mp4_frame_450</name>
+      <size>1</size>
+      <mode>annotation</mode>
+      <overlap>0</overlap>
+      <bugtracker/>
+      <created>2022-02-16 10:15:34.291241+00:00</created>
+      <updated>2022-02-28 10:09:16.973539+00:00</updated>
+      <start_frame>0</start_frame>
+      <stop_frame>0</stop_frame>
+      <frame_filter/>
+      <labels>
+        <label>
+          <name>content</name>
+          <color>#80f8bb</color>
+          <attributes>
+            <attribute>
+              <name>Difficult</name>
+              <mutable>False</mutable>
+              <input_type>checkbox</input_type>
+              <default_value>false</default_value>
+              <values>false</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>person</name>
+          <color>#c06060</color>
+          <attributes>
+            <attribute>
+              <name>hand_only</name>
+              <mutable>False</mutable>
+              <input_type>checkbox</input_type>
+              <default_value>false</default_value>
+              <values>false</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>visible_corner</name>
+          <color>#2a7dd1</color>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>invisible_corner</name>
+          <color>#3d3df5</color>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>content_red</name>
+          <color>#fa3253</color>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>content_white</name>
+          <color>#3df53d</color>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>content_blue</name>
+          <color>#3d3df5</color>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>content_green</name>
+          <color>#24b353</color>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>reflection</name>
+          <color>#f078f0</color>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>invisible_mid_corner</name>
+          <color>#89a408</color>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>visible_mid_corner</name>
+          <color>#64be70</color>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>invisible_picture_edge</name>
+          <color>#676770</color>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>visible_picture_edge</name>
+          <color>#9e96c3</color>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>board</name>
+          <color>#3d3df5</color>
+          <attributes>
+          </attributes>
+        </label>
+      </labels>
+      <segments>
+        <segment>
+          <id>3162</id>
+          <start>0</start>
+          <stop>0</stop>
+          <url>http://cvat.sharetheboard.com/?id=3162</url>
+        </segment>
+      </segments>
+      <owner>
+        <username>k_zuber</username>
+        <email>zuber.karolina96@gmail.com</email>
+      </owner>
+      <assignee>
+        <username>k_zuber</username>
+        <email>zuber.karolina96@gmail.com</email>
+      </assignee>
+    </task>
+    <dumped>2023-10-23 09:20:29.033813+00:00</dumped>
+    <frame_source type="video" path="video/YT_dark_KZ_12.1.mp4">
+      <video name="YT_dark_KZ_12.1.mp4" frame="450"/>
+    </frame_source>
+  </meta>
+  <image id="0" name="YT_dark_KZ_12.1.mp4_frame_450.png" width="320" height="240">
+    <polyline label="content_white" occluded="0" source="manual" points="74.40,34.30;82.50,33.40" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="50.98,54.51;71.18,53.81;99.48,54.71;128.46,53.32;139.98,53.56;151.02,55.48;159.42,58.12" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="69.80,128.60;85.60,130.30;86.40,129.30;86.30,128.30;85.70,127.60;82.30,125.50" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="54.90,38.00;52.30,38.70;48.60,41.70;47.10,43.30;46.20,45.00;46.40,46.50;47.20,47.20;49.20,47.20;50.70,46.70;53.30,45.20;54.60,43.20;55.30,38.70;54.40,44.20;54.40,45.80;55.30,46.80;57.20,47.20" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="64.74,37.45;62.24,40.55;60.14,43.45;60.04,44.85;60.64,46.65;61.74,46.85;62.94,45.85;63.84,44.65;64.64,42.85;64.94,37.65;64.04,38.85;69.44,39.55;71.34,39.75;71.84,40.75;70.24,42.45;68.94,44.25;68.84,45.55;69.64,46.25;72.34,44.85;76.94,41.25;81.94,33.85;84.54,28.75;81.24,35.15;77.04,41.85;76.64,43.95;77.04,44.75;77.94,44.85;79.24,43.55;82.94,38.25;80.74,41.45;80.74,43.15;81.44,44.05;82.44,44.15;83.84,43.35;86.64,41.25;88.74,39.85;93.04,38.75;89.74,39.45;88.44,40.95;87.74,42.65;87.84,44.15;88.44,45.05;89.94,45.55;91.74,45.55;93.04,45.25;95.94,43.75" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="109.20,42.50;108.00,43.60;106.20,44.50;104.30,44.60;103.20,44.10;103.20,42.90;105.00,41.20;111.50,36.70;110.70,40.30;109.30,42.70;110.50,43.80;112.00,44.00;113.20,43.40;115.30,40.70;117.80,37.50;119.00,36.60;121.00,36.60;122.00,37.20;122.30,39.00;121.30,41.70;120.50,44.00" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="130.95,39.00;131.35,37.10;130.35,36.50;128.25,36.90;125.65,38.50;124.15,40.30;123.55,42.50;124.05,44.30;125.95,45.70;128.05,45.80;130.65,45.60;133.55,44.20;137.55,41.40;139.15,37.60;142.15,26.20;136.75,45.40;137.85,42.10;142.35,38.60;142.65,40.00;142.55,42.40;143.65,44.50;147.55,48.00" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="37.40,120.90;35.20,121.60;32.90,121.80;32.00,121.20;31.60,119.90;32.50,118.70;35.70,115.80;38.40,114.30;39.90,114.70;40.20,115.80;39.90,118.00;39.20,120.00;39.20,121.80;40.10,122.40;40.90,122.50;42.00,121.70;44.10,119.80;45.40,117.50;47.00,116.90;49.20,116.80;50.00,117.30;50.30,118.50;49.80,119.50;48.60,120.70;47.80,121.30;46.70,121.90;45.70,121.40;45.30,120.30;44.70,118.50" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="55.92,118.08;57.52,118.18;58.72,117.08;58.82,115.48;58.72,114.28;57.52,113.68;56.42,113.68;55.02,113.88;53.80,114.90;52.80,116.90;52.62,119.78;54.02,121.58;56.02,122.18;58.22,122.18;59.92,121.68" z_order="0">
+    </polyline>
+    <points label="content_white" occluded="0" source="manual" points="63.82,119.88;90.82,34.42" z_order="0">
+    </points>
+    <polyline label="content_white" occluded="0" source="manual" points="49.89,62.49;54.93,63.82;65.28,70.45;70.32,76.15;75.49,84.37;78.54,93.13;81.85,105.20;84.51,121.11;86.10,136.76;86.10,148.30" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="64.77,61.23;71.29,66.42;76.48,72.17;81.46,79.25;85.10,86.21;87.20,94.50;88.60,101.40;91.51,97.04;96.27,89.86;100.91,84.33;105.66,80.68;111.30,77.80;116.16,75.82;122.20,75.00;129.54,75.27;133.63,76.81;139.37,79.58;145.50,84.80;149.43,90.52;156.62,104.56" z_order="0">
+    </polyline>
+    <polyline label="content_white" occluded="0" source="manual" points="92.50,147.69;91.16,130.50;89.06,108.16;94.02,100.14;102.05,90.78;108.92,84.86;115.03,82.18;120.95,81.42;128.02,83.14;135.09,86.96;139.67,90.40;143.30,93.83;147.12,99.95;149.79,106.06" z_order="0">
+    </polyline>
+    <polygon label="person" occluded="0" source="manual" points="15.59,240.00;13.39,222.96;6.79,180.06;12.01,165.20;19.16,175.93;25.76,181.98;31.54,182.53;35.94,178.95;39.52,172.08;40.89,164.10;39.79,158.60;46.39,152.55;48.04,148.43;48.59,134.95;45.29,132.20;42.27,130.00;40.34,129.72;38.97,131.38;38.42,133.85;32.92,137.70;29.34,147.33;28.51,139.90;26.50,131.20;22.19,122.85;15.31,117.07;6.80,111.30;6.80,103.90;10.64,101.40;12.56,99.47;15.04,89.57;17.51,88.75;19.71,86.27;20.26,81.05;19.16,78.84;16.96,77.19;17.79,67.57;17.79,64.54;15.86,61.79;13.11,59.87;6.79,53.82;6.51,240.00;15.59,240.00" z_order="0">
+      <attribute name="hand_only">false</attribute>
+    </polygon>
+    <points label="invisible_picture_edge" occluded="0" source="manual" points="7.43,218.15" z_order="0">
+    </points>
+    <points label="visible_picture_edge" occluded="0" source="manual" points="7.20,8.20" z_order="0">
+    </points>
+    <points label="visible_corner" occluded="0" source="manual" points="315.40,5.80;312.50,215.30" z_order="0">
+    </points>
+  </image>
+</annotations>
